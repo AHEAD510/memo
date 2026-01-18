@@ -1,0 +1,27 @@
+<style>/*
+.logo-wrap{
+position:absolute;
+left:50%;
+top:50%;
+transform: translate(-50%,-50%);
+transform-origin:center center;
+}
+
+.skew{
+transform-origin:center center;
+animation: skew 5s ease-out forwards;
+}
+
+@keyframes skew{
+0%,33%,66%,77%,100%{ transform: none; }
+33.3%{ transform: skewX(30deg); }
+33.6%{ transform: skewX(-30deg); }
+33.9%{ transform: none; }
+66.3%{ transform: skewX(5deg); }
+66.6%{ transform: skewX(-5deg); }
+66.9%{ transform: none; }
+77.3%{ transform: skewX(15deg); }
+77.6%{ transform: skewX(-15deg); }
+77.9%{ transform: none; }
+}*/
+</style>
